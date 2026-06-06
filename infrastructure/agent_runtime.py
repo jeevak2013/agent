@@ -2,7 +2,7 @@
 
 import logging
 import time
-from datetime import datetime
+from datetime import datetime, UTC
 from typing import Optional
 
 from shared.schemas.task_models import Task
@@ -37,7 +37,7 @@ class AgentRuntime:
             task=task,
             provider_name=self._provider.provider_name(),
             model_name=task.metadata.get("model", "mock-model"),
-            started_at=datetime.utcnow(),
+            started_at=datetime.now(UTC),
         )
 
         try:
@@ -61,8 +61,8 @@ class AgentRuntime:
             # Fallback: update and return the original task
             task.result = provider_response.content
             task.status = RuntimeState.COMPLETED
-            task.completed_at = datetime.utcnow()
-            task.updated_at = datetime.utcnow()
+            task.completed_at = datetime.now(UTC)
+            task.updated_at = datetime.now(UTC)
             return task
 
         except Exception as e:
@@ -89,7 +89,7 @@ class AgentRuntime:
                 {
                     "role": "user",
                     "content": task.description or task.title,
-                    "timestamp": datetime.utcnow(),
+                    "timestamp": datetime.now(UTC),
                 }
             ],
             model=task.metadata.get("model", "mock-model"),
@@ -127,9 +127,9 @@ class AgentRuntime:
                 title="Failed Task",
                 description=f"Task failed: {error}",
                 status=RuntimeState.FAILED,
-                created_at=datetime.utcnow(),
-                updated_at=datetime.utcnow(),
-                completed_at=datetime.utcnow(),
+                created_at=datetime.now(UTC),
+                updated_at=datetime.now(UTC),
+                completed_at=datetime.now(UTC),
                 error=error,
             )
             return task
@@ -148,9 +148,9 @@ class AgentRuntime:
                 title="Failed Task",
                 description="Task failed before completion manager initialization",
                 status=RuntimeState.FAILED,
-                created_at=datetime.utcnow(),
-                updated_at=datetime.utcnow(),
-                completed_at=datetime.utcnow(),
+                created_at=datetime.now(UTC),
+                updated_at=datetime.now(UTC),
+                completed_at=datetime.now(UTC),
                 error=error,
             )
             return task
