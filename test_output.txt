@@ -1,0 +1,127 @@
+..............................................................           [100%]
+============================== warnings summary ===============================
+C:\Users\Jeeva K\anaconda3\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+C:\Users\Jeeva K\anaconda3\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+C:\Users\Jeeva K\anaconda3\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+C:\Users\Jeeva K\anaconda3\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+C:\Users\Jeeva K\anaconda3\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+C:\Users\Jeeva K\anaconda3\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+  C:\Users\Jeeva K\anaconda3\Lib\site-packages\pydantic\_internal\_generate_schema.py:319: PydanticDeprecatedSince20: `json_encoders` is deprecated. See https://docs.pydantic.dev/2.12/concepts/serialization/#custom-serializers for alternatives. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+    warnings.warn(
+
+tests/unit/test_agent_runtime.py: 18 warnings
+  D:\agentproj\roo\agent\tests\unit\test_agent_runtime.py:28: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    created_at=datetime.utcnow(),
+
+tests/unit/test_agent_runtime.py: 18 warnings
+  D:\agentproj\roo\agent\tests\unit\test_agent_runtime.py:29: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    updated_at=datetime.utcnow(),
+
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_run_success
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_run_provider_error
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_task_state_machine_integration
+  D:\agentproj\roo\agent\infrastructure\agent_runtime.py:40: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    started_at=datetime.utcnow(),
+
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_run_success
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_run_provider_error
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_think
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_task_state_machine_integration
+  D:\agentproj\roo\agent\infrastructure\agent_runtime.py:92: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    "timestamp": datetime.utcnow(),
+
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_run_success
+  D:\agentproj\roo\agent\infrastructure\agent_runtime.py:64: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    task.completed_at = datetime.utcnow()
+
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_run_success
+  D:\agentproj\roo\agent\infrastructure\agent_runtime.py:65: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    task.updated_at = datetime.utcnow()
+
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_run_provider_error
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_task_state_machine_integration
+  D:\agentproj\roo\agent\infrastructure\agent_runtime.py:130: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    created_at=datetime.utcnow(),
+
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_run_provider_error
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_task_state_machine_integration
+  D:\agentproj\roo\agent\infrastructure\agent_runtime.py:131: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    updated_at=datetime.utcnow(),
+
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_run_provider_error
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_task_state_machine_integration
+  D:\agentproj\roo\agent\infrastructure\agent_runtime.py:132: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    completed_at=datetime.utcnow(),
+
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_fail_without_completion_manager
+  D:\agentproj\roo\agent\infrastructure\agent_runtime.py:151: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    created_at=datetime.utcnow(),
+
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_fail_without_completion_manager
+  D:\agentproj\roo\agent\infrastructure\agent_runtime.py:152: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    updated_at=datetime.utcnow(),
+
+tests/unit/test_agent_runtime.py::TestAgentRuntime::test_fail_without_completion_manager
+  D:\agentproj\roo\agent\infrastructure\agent_runtime.py:153: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    completed_at=datetime.utcnow(),
+
+tests/unit/test_completion_manager.py: 16 warnings
+  D:\agentproj\roo\agent\tests\unit\test_completion_manager.py:24: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    created_at=datetime.utcnow(),
+
+tests/unit/test_completion_manager.py: 16 warnings
+  D:\agentproj\roo\agent\tests\unit\test_completion_manager.py:25: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    updated_at=datetime.utcnow(),
+
+tests/unit/test_completion_manager.py::TestCompletionManager::test_complete_success
+tests/unit/test_completion_manager.py::TestCompletionManager::test_complete_with_invalid_response
+tests/unit/test_completion_manager.py::TestCompletionManager::test_task_metadata_handling
+tests/unit/test_completion_manager.py::TestCompletionManager::test_task_timestamps
+  D:\agentproj\roo\agent\infrastructure\completion_manager.py:41: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    self._task.completed_at = datetime.utcnow()
+
+tests/unit/test_completion_manager.py::TestCompletionManager::test_complete_success
+tests/unit/test_completion_manager.py::TestCompletionManager::test_complete_with_invalid_response
+tests/unit/test_completion_manager.py::TestCompletionManager::test_task_metadata_handling
+tests/unit/test_completion_manager.py::TestCompletionManager::test_task_timestamps
+  D:\agentproj\roo\agent\infrastructure\completion_manager.py:42: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    self._task.updated_at = datetime.utcnow()
+
+tests/unit/test_completion_manager.py::TestCompletionManager::test_fail_success
+  D:\agentproj\roo\agent\infrastructure\completion_manager.py:64: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    self._task.completed_at = datetime.utcnow()
+
+tests/unit/test_completion_manager.py::TestCompletionManager::test_fail_success
+  D:\agentproj\roo\agent\infrastructure\completion_manager.py:65: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    self._task.updated_at = datetime.utcnow()
+
+tests/unit/test_completion_manager.py::TestCompletionManager::test_completed_at_validation
+  D:\agentproj\roo\agent\tests\unit\test_completion_manager.py:163: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    self.task.completed_at = datetime.utcnow()
+
+tests/unit/test_event_bus.py: 18 warnings
+  D:\agentproj\roo\agent\infrastructure\event_bus.py:125: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    timestamp=datetime.utcnow(),
+
+tests/unit/test_event_bus.py: 11 warnings
+  D:\agentproj\roo\agent\infrastructure\event_bus.py:61: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    event.timestamp = datetime.utcnow()
+
+tests/unit/test_event_bus.py::TestEventBus::test_event_timestamps
+  D:\agentproj\roo\agent\tests\unit\test_event_bus.py:130: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    before_publish = datetime.utcnow()
+
+tests/unit/test_event_bus.py::TestEventBus::test_event_timestamps
+  D:\agentproj\roo\agent\tests\unit\test_event_bus.py:132: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    after_publish = datetime.utcnow()
+
+tests/unit/test_event_bus.py::TestEventBus::test_event_payload
+  D:\agentproj\roo\agent\tests\unit\test_event_bus.py:142: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    timestamp=datetime.utcnow(),
+
+tests/unit/test_event_bus.py::TestEventBus::test_event_metadata
+  D:\agentproj\roo\agent\tests\unit\test_event_bus.py:156: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    timestamp=datetime.utcnow(),
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+62 passed, 136 warnings in 0.40s
